@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A2A2A" />
+      <stop offset="1" stop-color="#0A0A2A" />
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#5EEAD4" />
+      <stop offset="0.5" stop-color="#34D399" />
+      <stop offset="1" stop-color="#A78BFA" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)" />
+  <!-- Code blocks -->
+  <g font-family="ui-monospace, monospace" font-size="14">
+    <rect x="60" y="100" width="320" height="120" rx="6" fill="rgba(255,255,255,0.04)" stroke="url(#g)" stroke-width="1.5" stroke-opacity="0.6" />
+    <text x="80" y="130" fill="#00F0FF">function</text>
+    <text x="148" y="130" fill="#E5E5E5">orchestrate(intent) {</text>
+    <text x="100" y="155" fill="#A78BFA">const</text>
+    <text x="160" y="155" fill="#E5E5E5">plan = await planner(intent);</text>
+    <text x="100" y="180" fill="#A78BFA">const</text>
+    <text x="160" y="180" fill="#E5E5E5">res = await executor(plan);</text>
+    <text x="100" y="205" fill="#FF2E9F">return</text>
+    <text x="160" y="205" fill="#E5E5E5">critic.review(res);</text>
+    <text x="80" y="230" fill="#E5E5E5">}</text>
+  </g>
+  <g font-family="ui-monospace, monospace" font-size="14">
+    <rect x="420" y="100" width="320" height="120" rx="6" fill="rgba(255,255,255,0.04)" stroke="url(#g)" stroke-width="1.5" stroke-opacity="0.4" />
+    <text x="440" y="130" fill="#FBBF24">// eval</text>
+    <text x="500" y="130" fill="#E5E5E5">await eval.run({</text>
+    <text x="460" y="155" fill="#34D399">dataset:</text>
+    <text x="540" y="155" fill="#E5E5E5">"v3-mastery",</text>
+    <text x="460" y="180" fill="#34D399">threshold:</text>
+    <text x="555" y="180" fill="#FF2E9F">0.94</text>
+    <text x="460" y="205" fill="#34D399">regress:</text>
+    <text x="545" y="205" fill="#E5E5E5">true</text>
+    <text x="440" y="230" fill="#E5E5E5">});</text>
+  </g>
+  <g font-family="ui-monospace, monospace" font-size="14">
+    <rect x="240" y="280" width="320" height="120" rx="6" fill="rgba(255,255,255,0.04)" stroke="url(#g)" stroke-width="1.5" stroke-opacity="0.8" />
+    <text x="260" y="310" fill="#00F0FF">const</text>
+    <text x="320" y="310" fill="#E5E5E5">out = await twin.ask(</text>
+    <text x="280" y="335" fill="#FF2E9F">"Plan my week"</text>
+    <text x="260" y="360" fill="#E5E5E5">);</text>
+    <text x="260" y="385" fill="#8A8A8A">// → 5-step structured plan</text>
+  </g>
+  <text x="40" y="470" font-family="ui-monospace, monospace" font-size="14" fill="#8A8A8A" letter-spacing="2">PROMPTS · ARCHITECTURE</text>
+</svg>

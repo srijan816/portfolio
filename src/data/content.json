@@ -1,0 +1,455 @@
+{
+  "_comment": "REPLACE every value below with your real data. Keys, structure, and types must stay identical. See src/data/types.ts for the full schema.",
+
+  "profile": {
+    "name": "Srijan",
+    "fullName": "Srijan",
+    "role": "Systems Orchestrator",
+    "tagline": "I build systems that orchestrate the rest of life.",
+    "expertise": [
+      "Orchestration Systems",
+      "EdTech Platforms",
+      "Workflow Automation",
+      "Decision-Tree Optimizers",
+      "Prompt Architectures",
+      "Digital Marketing Systems"
+    ],
+    "bio": [
+      "I'm an orchestrator. I design intelligent systems that connect models, tools, and people so the rest of life — work, learning, creation — runs on rails.",
+      "Over the last several years I've shipped production agents that decide, route, and improve themselves; EdTech curricula that adapt in real time; and decision-tree frameworks that have measurably boosted accuracy by 40%+.",
+      "I treat every project like a small organism: observable, versioned, and tuned. If it can't be measured, it can't be orchestrated."
+    ],
+    "stats": [
+      { "value": 12, "suffix": "+", "label": "Systems orchestrated" },
+      { "value": 43, "suffix": "%", "label": "Decision-tree accuracy boost" },
+      { "value": 8, "suffix": "", "label": "Industries served" },
+      { "value": 100, "suffix": "%", "label": "Production-grade" }
+    ],
+    "portrait": "/portrait.svg",
+    "location": "Remote · Worldwide",
+    "pronouns": "he/him"
+  },
+
+  "skills": [
+    {
+      "id": "orchestrators",
+      "title": "Orchestrators & Agent Frameworks",
+      "icon": "Network",
+      "category": "Orchestrators & Agent Frameworks",
+      "progress": 95,
+      "bullets": [
+        "Multi-agent topologies with LangGraph & CrewAI",
+        "Tool-use planning, fallback, and self-correction",
+        "Memory architectures: short, long, episodic",
+        "Production observability with traces + evals"
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "Prompt Engineering & Architectures",
+      "icon": "TerminalSquare",
+      "category": "Prompt Engineering & Architectures",
+      "progress": 92,
+      "bullets": [
+        "Composable prompt systems with versioning",
+        "Chain-of-thought, ReAct, and tree-of-thought",
+        "Structured outputs and tool calling at scale",
+        "Eval harnesses and regression testing"
+      ]
+    },
+    {
+      "id": "edtech",
+      "title": "EdTech & Learning Systems",
+      "icon": "GraduationCap",
+      "category": "EdTech & Learning Systems",
+      "progress": 88,
+      "bullets": [
+        "Adaptive curricula driven by mastery signals",
+        "Tutor agents with socratic feedback loops",
+        "Learner analytics & dropout prediction",
+        "Authoring tools for non-technical educators"
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Workflow Optimization & Decision Trees",
+      "icon": "GitBranch",
+      "category": "Workflow Optimization & Decision Trees",
+      "progress": 90,
+      "bullets": [
+        "Decision-tree optimization (+40% accuracy)",
+        "Process mining and bottleneck discovery",
+        "Zero-code builders for ops teams",
+        "A/B and multi-armed bandit routing"
+      ]
+    },
+    {
+      "id": "marketing",
+      "title": "Digital Marketing Systems",
+      "icon": "Megaphone",
+      "category": "Digital Marketing Systems",
+      "progress": 84,
+      "bullets": [
+        "Campaign generators with brand-voice control",
+        "Attribution models & cohort analytics",
+        "Funnel orchestration across channels",
+        "Lifecycle messaging with LLM copywriting"
+      ]
+    },
+    {
+      "id": "video",
+      "title": "Instruction-Based Video Editing",
+      "icon": "Film",
+      "category": "Instruction-Based Video Editing",
+      "progress": 80,
+      "bullets": [
+        "Text-to-final-cut pipelines",
+        "Auto B-roll, captions, and chaptering",
+        "Style transfer from reference creators",
+        "Export presets for every major platform"
+      ]
+    }
+  ],
+
+  "categories": [
+    "All",
+    "Orchestration",
+    "EdTech",
+    "Workflow",
+    "Decision Trees",
+    "Marketing",
+    "Video",
+    "Prompt"
+  ],
+
+  "projects": [
+    {
+      "id": "neural-orchestrator-v2",
+      "title": "Neural Orchestrator v2",
+      "impact": "Multi-agent system that automates the rest of life.",
+      "category": "Orchestration",
+      "stack": ["LangGraph", "OpenAI", "FastAPI", "Postgres", "Redis"],
+      "metrics": [
+        { "label": "Tasks automated / week", "value": "3,400+" },
+        { "label": "Avg. time saved / user", "value": "11 hrs" },
+        { "label": "Self-correction rate", "value": "92%" }
+      ],
+      "thumbnail": "/projects/orchestrator.svg",
+      "problem": "Knowledge workers juggle dozens of tools. Each tool needs context, and context lives in five other tools. The result is a half-day of glue work for every hour of real work.",
+      "approach": "I designed a graph of specialized agents — planner, researcher, executor, critic — that share an episodic memory and a typed tool registry. The planner proposes, the critic rejects, the executor ships.",
+      "architecture": "Planner → Researcher → Executor → Critic (loop) → Memory write. Every node emits structured traces that flow into an eval harness.",
+      "tech": ["LangGraph", "OpenAI o1", "FastAPI", "Postgres + pgvector", "Redis", "LangSmith"],
+      "liveDemoUrl": "#",
+      "caseStudyUrl": "#",
+      "accent": "from-cyan-400 via-purple-500 to-fuchsia-500"
+    },
+    {
+      "id": "edtech-adaptive",
+      "title": "EdTech Adaptive Learning Platform",
+      "impact": "Personalized curricula that move at the speed of mastery.",
+      "category": "EdTech",
+      "stack": ["Next.js", "tRPC", "OpenAI", "Supabase", "Stripe"],
+      "metrics": [
+        { "label": "Learner mastery lift", "value": "+38%" },
+        { "label": "Drop-off reduction", "value": "−27%" },
+        { "label": "Active learners", "value": "12,000+" }
+      ],
+      "thumbnail": "/projects/edtech.svg",
+      "problem": "Most courses treat every learner the same. The fast get bored, the slow get lost, and both quietly churn.",
+      "approach": "I built a mastery engine that scores every interaction, then re-sequences the curriculum in real time. Tutors — human and AI — only intervene when the engine flags friction.",
+      "architecture": "Content graph → Mastery model → Sequencer → Tutor agents → Analytics loop.",
+      "tech": ["Next.js", "tRPC", "OpenAI", "Supabase", "PostHog", "Stripe"],
+      "liveDemoUrl": "#",
+      "caseStudyUrl": "#",
+      "accent": "from-emerald-400 via-cyan-400 to-purple-500"
+    },
+    {
+      "id": "decision-tree-optimizer",
+      "title": "Decision Tree Optimizer",
+      "impact": "Framework that boosts decision-tree accuracy by 40%+.",
+      "category": "Decision Trees",
+      "stack": ["Python", "XGBoost", "Optuna", "Ray"],
+      "metrics": [
+        { "label": "Accuracy gain", "value": "+43%" },
+        { "label": "Training time", "value": "−62%" },
+        { "label": "Datasets tested", "value": "120+" }
+      ],
+      "thumbnail": "/projects/decision-tree.svg",
+      "problem": "Off-the-shelf tree models plateau fast. Feature engineering and hyper-tuning eat weeks of analyst time for marginal gains.",
+      "approach": "A meta-optimizer that explores feature crosses, prune schedules, and ensembling strategies in parallel — guided by a learned prior over what works for a given dataset shape.",
+      "architecture": "Dataset fingerprint → Prior model → Search (Ray) → Candidate ensemble → Calibrated deploy.",
+      "tech": ["Python", "XGBoost", "LightGBM", "Optuna", "Ray", "MLflow"],
+      "liveDemoUrl": "#",
+      "caseStudyUrl": "#",
+      "accent": "from-purple-500 via-fuchsia-500 to-pink-400"
+    },
+    {
+      "id": "marketing-copilot",
+      "title": "Digital Marketing Co-Pilot",
+      "impact": "Campaign generator + analytics that ships a brief in 90 seconds.",
+      "category": "Marketing",
+      "stack": ["Next.js", "OpenAI", "Segment", "BigQuery"],
+      "metrics": [
+        { "label": "Brief turnaround", "value": "90s" },
+        { "label": "CTR lift vs. baseline", "value": "+22%" },
+        { "label": "Channels integrated", "value": "14" }
+      ],
+      "thumbnail": "/projects/marketing.svg",
+      "problem": "Marketers spend 60% of their time on rote production and 40% on strategy. The ratio is backwards.",
+      "approach": "A co-pilot that turns a one-line goal into a full multi-channel brief — copy, creative direction, audience, and budget split — then closes the loop with live attribution data.",
+      "architecture": "Goal → Strategy agent → Brief generator → Creative + Audience agents → Live attribution → Re-plan loop.",
+      "tech": ["Next.js", "OpenAI", "Segment", "BigQuery", "dbt", "Looker"],
+      "liveDemoUrl": "#",
+      "caseStudyUrl": "#",
+      "accent": "from-pink-400 via-rose-400 to-amber-300"
+    },
+    {
+      "id": "video-editor",
+      "title": "Instruction-Based Video Editor",
+      "impact": "Type a paragraph, ship a final cut.",
+      "category": "Video",
+      "stack": ["Next.js", "OpenAI", "FFmpeg", "Remotion"],
+      "metrics": [
+        { "label": "Edit speedup", "value": "8×" },
+        { "label": "Captions accuracy", "value": "98.4%" },
+        { "label": "Export presets", "value": "20+" }
+      ],
+      "thumbnail": "/projects/video.svg",
+      "problem": "Editing still takes 5–10× the duration of the final video. Most of that is mechanical — cuts, captions, B-roll — not creative.",
+      "approach": "A text-in / cut-out pipeline. The model reads the brief, indexes the raw footage, and assembles a timeline that respects pacing, captions, and brand presets.",
+      "architecture": "Brief → Footage indexer → Scene planner → Assembler (Remotion) → Render (FFmpeg).",
+      "tech": ["Next.js", "OpenAI", "Whisper", "FFmpeg", "Remotion", "S3"],
+      "liveDemoUrl": "#",
+      "caseStudyUrl": "#",
+      "accent": "from-sky-400 via-blue-500 to-indigo-500"
+    },
+    {
+      "id": "prompt-playground",
+      "title": "Prompt Architecture Playground",
+      "impact": "Reusable, versioned, evaluated prompt systems.",
+      "category": "Prompt",
+      "stack": ["TypeScript", "Bun", "OpenAI", "SQLite"],
+      "metrics": [
+        { "label": "Prompts in library", "value": "300+" },
+        { "label": "Avg. eval coverage", "value": "94%" },
+        { "label": "Reuse across teams", "value": "11" }
+      ],
+      "thumbnail": "/projects/prompts.svg",
+      "problem": "Prompts live in Notion docs and Slack threads. Nobody knows which version is live, which is winning, or which is safe to change.",
+      "approach": "A versioned prompt registry with a typed schema, built-in evals, and a diff viewer. Promote to production with one click; roll back with another.",
+      "architecture": "Prompt registry → Eval harness → Diff + approval → Deploy hook → Production telemetry.",
+      "tech": ["TypeScript", "Bun", "OpenAI", "SQLite", "Vercel"],
+      "liveDemoUrl": "#",
+      "caseStudyUrl": "#",
+      "accent": "from-cyan-300 via-teal-400 to-emerald-400"
+    },
+    {
+      "id": "workflow-suite",
+      "title": "Workflow Automation Suite",
+      "impact": "Zero-code system builder for ops teams.",
+      "category": "Workflow",
+      "stack": ["Next.js", "tRPC", "Temporal", "Postgres"],
+      "metrics": [
+        { "label": "Workflows in production", "value": "180+" },
+        { "label": "Avg. ops hours saved", "value": "37 / wk" },
+        { "label": "Reliability SLA", "value": "99.95%" }
+      ],
+      "thumbnail": "/projects/workflow.svg",
+      "problem": "Ops teams glue SaaS tools together with brittle scripts. When a vendor changes an API, the script — and the team — is on fire.",
+      "approach": "A visual builder on top of Temporal. Drag nodes, wire triggers, version every change, and let the runtime handle retries, idempotency, and observability for free.",
+      "architecture": "Trigger → Node graph (Temporal workflow) → Connector adapters → Audit log → Ops dashboard.",
+      "tech": ["Next.js", "tRPC", "Temporal", "Postgres", "React Flow"],
+      "liveDemoUrl": "#",
+      "caseStudyUrl": "#",
+      "accent": "from-amber-300 via-orange-400 to-rose-500"
+    }
+  ],
+
+  "timeline": [
+    {
+      "date": "2026 — Now",
+      "role": "Independent Systems Orchestrator",
+      "org": "Self-directed",
+      "description": "Shipping agentic systems, EdTech platforms, and decision-tree optimizers for founders and product teams."
+    },
+    {
+      "date": "2024 — 2026",
+      "role": "Lead AI Engineer",
+      "org": "Stealth EdTech",
+      "description": "Built the adaptive learning engine that took mastery lift from 0% to 38% across 12k learners."
+    },
+    {
+      "date": "2023 — 2024",
+      "role": "Founding Engineer",
+      "org": "Marketing Co-Pilot",
+      "description": "Took a one-line brief to a multi-channel campaign in 90 seconds. Scaled to 14 channels."
+    },
+    {
+      "date": "2021 — 2023",
+      "role": "ML Engineer",
+      "org": "Decision Systems Lab",
+      "description": "Published the decision-tree optimizer framework — 40%+ accuracy gain across 120 datasets."
+    },
+    {
+      "date": "2019 — 2021",
+      "role": "Software Engineer",
+      "org": "Workflow Tools Inc.",
+      "description": "Owned the first zero-code workflow builder; 180+ workflows shipped to production."
+    }
+  ],
+
+  "insights": [
+    {
+      "title": "The orchestrator mindset: systems over scripts",
+      "excerpt": "Why I stopped writing one-off automations and started composing small, observable agents instead.",
+      "category": "Orchestration",
+      "url": "#",
+      "readTime": "6 min"
+    },
+    {
+      "title": "Decision trees are back — and they ship",
+      "excerpt": "A practical guide to squeezing 40%+ accuracy out of tree models with the right priors.",
+      "category": "Decision Trees",
+      "url": "#",
+      "readTime": "9 min"
+    },
+    {
+      "title": "EdTech that actually adapts",
+      "excerpt": "What changes when the curriculum is a living graph, not a static syllabus.",
+      "category": "EdTech",
+      "url": "#",
+      "readTime": "7 min"
+    },
+    {
+      "title": "Prompt systems, not prompt hacks",
+      "excerpt": "Treating prompts as versioned, evaluated software instead of clever strings.",
+      "category": "Prompt Engineering",
+      "url": "#",
+      "readTime": "5 min"
+    }
+  ],
+
+  "twin": {
+    "name": "Srijan Twin",
+    "tagline": "Ask me about orchestration, EdTech, decision trees, or how I'd approach your system.",
+    "knowledgeBase": [
+      {
+        "patterns": ["hi", "hello", "hey", "yo", "sup"],
+        "response": "Hey 👋 I'm Srijan's digital twin. Ask me about orchestration, EdTech, decision trees, prompt systems, or anything else from the portfolio."
+      },
+      {
+        "patterns": ["who are you", "what are you", "about you", "about srijan"],
+        "response": "I'm a digital twin of {{name}} — an orchestrator who designs intelligent systems. I can answer questions about their work, projects, and approach. Try asking about 'orchestration', 'projects', or 'how to work together'."
+      },
+      {
+        "patterns": ["orchestration", "agents", "agent framework", "langgraph", "crewai"],
+        "response": "{{name}} designs multi-agent systems with LangGraph, CrewAI, and bespoke tool-use loops. The flagship project is Neural Orchestrator v2 — a planner/researcher/executor/critic graph that automates 3,400+ tasks per week. Want details? Ask about 'neural orchestrator'."
+      },
+      {
+        "patterns": ["neural orchestrator", "orchestrator v2"],
+        "response": "Neural Orchestrator v2 is a graph of specialized agents (planner, researcher, executor, critic) sharing an episodic memory. Average user saves 11 hours/week; self-correction rate is 92%. Live demo and case study are linked in the Projects section."
+      },
+      {
+        "patterns": ["edtech", "education", "learning", "tutor", "adaptive"],
+        "response": "{{name}} built an EdTech adaptive learning platform that scores every interaction and re-sequences the curriculum in real time. It produced a 38% mastery lift and 27% drop-off reduction across 12,000+ learners. Ask about 'edtech platform' for the architecture."
+      },
+      {
+        "patterns": ["decision tree", "tree", "accuracy", "optimizer", "ml"],
+        "response": "The Decision Tree Optimizer is a meta-optimizer that explores feature crosses, prune schedules, and ensembling — guided by a learned prior over dataset shape. Result: +43% accuracy, −62% training time, validated on 120+ datasets."
+      },
+      {
+        "patterns": ["marketing", "campaign", "co-pilot", "growth"],
+        "response": "The Digital Marketing Co-Pilot turns a one-line goal into a multi-channel brief in 90 seconds — copy, creative, audience, budget. It closed the loop with attribution data and produced a +22% CTR lift."
+      },
+      {
+        "patterns": ["video", "edit", "video editor", "instruction"],
+        "response": "The Instruction-Based Video Editor reads a paragraph and ships a final cut — captions, B-roll, pacing, brand presets. 8× faster than manual editing, 98.4% caption accuracy."
+      },
+      {
+        "patterns": ["prompts", "prompt engineering", "prompt architecture"],
+        "response": "The Prompt Architecture Playground is a versioned prompt registry with a typed schema, evals, and diff viewer. 300+ prompts in the library, 94% eval coverage, 11 teams reusing them in production."
+      },
+      {
+        "patterns": ["workflow", "automation", "zero code", "no code"],
+        "response": "The Workflow Automation Suite is a zero-code builder on Temporal. 180+ workflows in production, 37 ops hours saved per week, 99.95% SLA."
+      },
+      {
+        "patterns": ["contact", "hire", "work together", "email", "calendly", "book", "call"],
+        "response": "The fastest way is the contact form at the bottom of the page. You can also book directly via the Calendly link in the footer, or email {{email}}."
+      },
+      {
+        "patterns": ["stack", "tech", "technologies", "tools"],
+        "response": "{{name}}'s daily stack: TypeScript, Next.js, Python, LangGraph, OpenAI, Postgres, Temporal, Framer Motion, GSAP, R3F, Tailwind, shadcn/ui. Whatever the problem — pick the boring tool that ships."
+      },
+      {
+        "patterns": ["rate", "pricing", "cost", "budget", "how much"],
+        "response": "Engagements vary — short architecture sprints, multi-month builds, or ongoing advisory. Send a brief via the contact form and I'll reply with options within 48 hours."
+      },
+      {
+        "patterns": ["thanks", "thank you", "cool", "awesome"],
+        "response": "Glad it landed. If you want to take it further, the contact form is just below. 👇"
+      }
+    ],
+    "prompts": [
+      {
+        "label": "Plan my week",
+        "input": "Plan my week. I have 3 product launches, 2 customer calls, and a conference talk to prep. Optimize for deep work.",
+        "structured": {
+          "intent": "Weekly planning with deep-work optimization",
+          "steps": [
+            "Inventory: list launches, calls, talk with rough effort estimates",
+            "Cluster: group launches by cognitive load and dependencies",
+            "Anchor: reserve 2 × 90-min deep blocks per day, no meetings",
+            "Sequence: prep talk first (longest feedback loop), launches after",
+            "Buffer: leave Friday afternoon for spillover + reflection"
+          ],
+          "output": "Mon: Talk outline + Launch A kickoff · Tue: Deep work · Wed: Customer calls + Launch B · Thu: Deep work + Rehearsal · Fri: Launch C + Buffer"
+        }
+      },
+      {
+        "label": "Score a startup idea",
+        "input": "Score this idea: an AI tutor that adapts in real time to a learner's confusion signals. Audience: self-taught devs.",
+        "structured": {
+          "intent": "Rapid idea scoring (4-axis)",
+          "steps": [
+            "Clarity: restate the idea in one sentence without jargon",
+            "Pain: estimate frequency and intensity of the underlying pain",
+            "Differentiation: list 3 existing alternatives and the gap",
+            "Feasibility: call out the hardest technical + distribution risk"
+          ],
+          "output": "Clarity 9/10 · Pain 8/10 · Differentiation 7/10 (vs. Khanmigo, Photomath) · Feasibility 7/10 (real-time confusion signals are hard). Verdict: build a 2-week prototype of the confusion signal alone."
+        }
+      },
+      {
+        "label": "Refactor a workflow",
+        "input": "Our content team publishes 8 posts/week across 4 channels. The current process has 11 hand-offs. Refactor it.",
+        "structured": {
+          "intent": "Workflow refactor with hand-off minimization",
+          "steps": [
+            "Map: list every hand-off, owner, and tool",
+            "Cluster: group hand-offs by where the real decision happens",
+            "Automate: convert handoffs that only check status into triggers",
+            "Decide: keep humans only at the 3 irreducible decision points",
+            "Instrument: add a timing log at every step"
+          ],
+          "output": "From 11 → 3 human hand-offs. 2 fully automated triggers. New TTR (time-to-publish): 4 days → 14 hours."
+        }
+      }
+    ]
+  },
+
+  "contact": {
+    "heading": "Let's orchestrate something.",
+    "subheading": "Tell me about the system. I'll reply within 48 hours with options.",
+    "projectTypes": [
+      "Orchestration / agentic system",
+      "EdTech platform",
+      "Workflow automation",
+      "Decision-tree / ML optimization",
+      "Digital marketing system",
+      "Instruction-based video pipeline",
+      "Prompt architecture review",
+      "Other"
+    ]
+  }
+}

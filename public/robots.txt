@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://app4.sniperip.com/sitemap.xml

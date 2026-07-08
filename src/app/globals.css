@@ -1,0 +1,215 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* -------------------------------------------------------------------------- */
+/*  Cyber-futuristic palette — single source of truth for colors.             */
+/*  Tailwind v4 reads these as design tokens via the @theme block below.     */
+/* -------------------------------------------------------------------------- */
+:root {
+  --bg: #0a0a0a;
+  --bg-elev: #111111;
+  --bg-elev-2: #161616;
+  --text: #e5e5e5;
+  --text-muted: #8a8a8a;
+  --text-dim: #5a5a5a;
+  --cyan: #00f0ff;
+  --purple: #a855f7;
+  --magenta: #ff2e9f;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --border: rgba(255, 255, 255, 0.06);
+  --border-strong: rgba(255, 255, 255, 0.12);
+  --gradient-primary: linear-gradient(90deg, #00f0ff 0%, #a855f7 50%, #ff2e9f 100%);
+  --gradient-glow: radial-gradient(ellipse at top, rgba(168, 85, 247, 0.15) 0%, transparent 60%);
+
+  --font-display: var(--font-space-grotesk), "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, "JetBrains Mono", "Menlo", monospace;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-elev: var(--bg-elev);
+  --color-bg-elev-2: var(--bg-elev-2);
+  --color-text: var(--text);
+  --color-muted: var(--text-muted);
+  --color-dim: var(--text-dim);
+  --color-cyan: var(--cyan);
+  --color-purple: var(--purple);
+  --color-magenta: var(--magenta);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+/* -------------------------------------------------------------------------- */
+/*  Base reset                                                                */
+/* -------------------------------------------------------------------------- */
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Lenis sets this dynamically — keep default as fallback */
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--cyan) 35%, transparent);
+  color: var(--text);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--cyan), var(--purple));
+  border-radius: 8px;
+  border: 2px solid var(--bg);
+}
+
+/* -------------------------------------------------------------------------- */
+/*  Utility classes                                                           */
+/* -------------------------------------------------------------------------- */
+.text-gradient {
+  background: var(--gradient-primary);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.bg-gradient-primary {
+  background: var(--gradient-primary);
+}
+
+.border-gradient {
+  position: relative;
+  background: var(--bg-elev);
+  background-clip: padding-box;
+  border: 1px solid transparent;
+}
+.border-gradient::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: var(--gradient-primary);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.glow-cyan {
+  box-shadow:
+    0 0 0 1px color-mix(in oklab, var(--cyan) 50%, transparent),
+    0 0 24px color-mix(in oklab, var(--cyan) 25%, transparent);
+}
+
+.glow-purple {
+  box-shadow:
+    0 0 0 1px color-mix(in oklab, var(--purple) 50%, transparent),
+    0 0 24px color-mix(in oklab, var(--purple) 25%, transparent);
+}
+
+.glow-text {
+  text-shadow:
+    0 0 8px color-mix(in oklab, var(--cyan) 60%, transparent),
+    0 0 24px color-mix(in oklab, var(--purple) 30%, transparent);
+}
+
+.section {
+  position: relative;
+  padding-block: 6rem;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding-block: 8rem;
+  }
+}
+
+.section-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    color-mix(in oklab, var(--cyan) 50%, transparent) 25%,
+    color-mix(in oklab, var(--purple) 50%, transparent) 50%,
+    color-mix(in oklab, var(--magenta) 50%, transparent) 75%,
+    transparent 100%
+  );
+  opacity: 0.5;
+}
+
+/* Kinetic typography helpers */
+.kinetic-letter {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* Reduced motion respect */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Focus visible — accessible across the whole site */
+:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Hide custom cursor on touch devices */
+@media (hover: none) {
+  .custom-cursor {
+    display: none !important;
+  }
+}
